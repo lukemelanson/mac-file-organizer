@@ -1,0 +1,25 @@
+{
+  "name": "mac-file-organizer",
+  "version": "1.0.0",
+  "description": "Scheduled file organizer for macOS Downloads folder - auto-sorts, finds duplicates, and archives old files",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "organize": "node src/index.js organize",
+    "find-duplicates": "node src/index.js duplicates",
+    "find-old": "node src/index.js old",
+    "dry-run": "node src/index.js organize --dry-run",
+    "config": "node src/index.js config"
+  },
+  "keywords": [
+    "macos",
+    "file-organizer",
+    "downloads",
+    "automation",
+    "duplicates"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}

@@ -1,0 +1,47 @@
+{
+  "downloadsFolderPath": "~/Downloads",
+  "archiveBasePath": "~/Downloads/.archive",
+  "organizationRules": {
+    "images": {
+      "extensions": [".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".bmp", ".tiff"],
+      "folder": "Images"
+    },
+    "documents": {
+      "extensions": [".pdf", ".doc", ".docx", ".txt", ".xlsx", ".xls", ".pptx", ".ppt"],
+      "folder": "Documents"
+    },
+    "videos": {
+      "extensions": [".mp4", ".mov", ".avi", ".mkv", ".wmv", ".flv", ".webm"],
+      "folder": "Videos"
+    },
+    "audio": {
+      "extensions": [".mp3", ".wav", ".flac", ".aac", ".m4a", ".wma", ".ogg"],
+      "folder": "Audio"
+    },
+    "archives": {
+      "extensions": [".zip", ".rar", ".7z", ".tar", ".gz", ".bz2"],
+      "folder": "Archives"
+    },
+    "code": {
+      "extensions": [".js", ".ts", ".py", ".java", ".cpp", ".c", ".go", ".rb", ".php", ".html", ".css", ".json"],
+      "folder": "Code"
+    },
+    "other": {
+      "extensions": [],
+      "folder": "Other"
+    }
+  },
+  "duplicateHandling": {
+    "enabled": true,
+    "archiveFolder": "Duplicates",
+    "keepNewer": true
+  },
+  "oldFileHandling": {
+    "enabled": true,
+    "archiveFolder": "Old Files",
+    "daysThreshold": 90,
+    "skipFolders": [".archive", "Images", "Documents", "Videos", "Audio", "Archives", "Code", "Other"]
+  },
+  "dryRun": false,
+  "verbose": true
+}
